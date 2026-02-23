@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# LLaMa-Agentic-framewrok
-# LLaMa-Agentic-framewrok
-# LLaMa-Agentic-framewrok
 =======
 # Health Portal - Syndromic Surveillance System
 
